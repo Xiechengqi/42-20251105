@@ -1,0 +1,53 @@
+{
+ "exe": "./../bin/masa-tee-worker",
+ "key": "private.pem",
+ "debug": false,
+ "heapSize": 4092,
+ "executableHeap": false,
+ "productID": 1,
+ "securityVersion": 5,
+ "mounts": [
+    {
+        "target": "/tmp",
+        "type": "memfs"
+    },
+    {
+        "source": "/home/masa/",
+        "target": "/home/masa/",
+        "type": "hostfs",
+        "readOnly": false
+    }
+  ],
+  "env": [
+      {"name": "PWD", "value": "/home/masa"},
+      {"name": "HOME", "fromHost": true},
+      {"name": "LANG", "fromHost": true},
+      {"name": "STANDALONE", "fromHost": true},
+      {"name": "LOG_LEVEL", "fromHost": true},
+      {"name": "API_KEY", "fromHost":true},
+      {"name": "DATA_DIR", "fromHost":true},
+      {"name": "ENABLE_PPROF", "fromHost":true},
+      {"name": "JOB_TIMEOUT_SECONDS", "fromHost":true},
+      {"name": "LISTEN_ADDRESS", "fromHost":true},
+      {"name": "MAX_JOBS", "fromHost":true},
+      {"name": "OE_SIMULATION", "fromHost":true},
+      {"name": "RESULT_CACHE_MAX_AGE_SECONDS", "fromHost":true},
+      {"name": "RESULT_CACHE_MAX_SIZE", "fromHost":true},
+      {"name": "STATS_BUF_SIZE", "fromHost":true},
+      {"name": "TIKTOK_API_USER_AGENT", "fromHost":true},
+      {"name": "TIKTOK_DEFAULT_LANGUAGE", "fromHost":true},
+      {"name": "TWITTER_ACCOUNTS", "fromHost":true},
+      {"name": "TWITTER_API_KEYS", "fromHost":true},
+      {"name": "APIFY_API_KEY", "fromHost":true},
+      {"name": "GEMINI_API_KEY", "fromHost":true},
+      {"name": "CLAUDE_API_KEY", "fromHost":true},
+      {"name": "TWITTER_SKIP_LOGIN_VERIFICATION", "fromHost":true},
+      {"name": "WEBSCRAPER_BLACKLIST", "fromHost":true}
+    ],
+ "files": [
+    {
+        "source": "/etc/ssl/certs/ca-certificates.crt",
+        "target": "/etc/ssl/certs/ca-certificates.crt"
+    }
+  ]
+}
